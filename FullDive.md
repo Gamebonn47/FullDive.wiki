@@ -5,6 +5,9 @@
 * https://www.youtube.com/watch?v=LI-rPnriG88
 * https://www.youtube.com/watch?v=NZlIL0iI1Sg
 * https://www.youtube.com/watch?v=A4BR4Iqfy7w&t=66s
+* https://www.youtube.com/watch?v=Ru7HRkFNM7w
+* https://www.youtube.com/watch?v=rsCul1sp4hQ
+* https://www.youtube.com/watch?v=kPGa_FuGPIc
 * Sword Art Online SS1
 * Sword Art Online SS2
 * Sword Art Online Trailer
